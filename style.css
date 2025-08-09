@@ -1,0 +1,51 @@
+.box_shadow{
+    margin-top: 20px;
+    padding-top: 40px;
+}
+.box_shadow>.row{
+    margin-left: 8px;
+}
+
+.naav>a{
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.row>.rang{
+    padding: 7px;
+    padding-left: 5px;
+    border-radius: 10px;
+    border: 1px solid rgb(56, 55, 55);
+}
+.rang>span{
+    padding-top: 7.9px;
+    padding-right: 229px;
+    padding-left: 12px;
+    padding-bottom: 9px;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    background-color: rgb(0, 91, 160);
+}
+
+.partition{
+    padding-left: 20px;
+    padding-right: 10px;
+}
+.row>.display{
+    padding-left: 30vh;
+    padding-top: 4vh;
+}
+#box{
+    width: 300px;
+    height: 200px;
+    margin: auto;
+    background-color: violet;
+    box-shadow: 10px 20px 2px red;
+}
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
